@@ -4168,5 +4168,10 @@
     "timestamp": "2026-12-08T15:12:47+00:00",
     "bank_sells_sgd": 16018.0,
     "bank_buys_sgd": 15641.0
+  },
+  {
+    "timestamp": "2026-12-09T01:40:41+00:00",
+    "bank_sells_sgd": 15850.0,
+    "bank_buys_sgd": 15470.0
   }
 ]
